@@ -1,6 +1,6 @@
 # 💫 About Me:
 I am currently working on data analytics <br>Sql<br>Python <br>Power BI
-
+  [![HitCount](https://hits.dwyl.com/AnkitSaini491/AnkitSaini491.svg?style=flat-square&show=unique)](http://hits.dwyl.com/AnkitSaini491/AnkitSaini491
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Codewithsyco) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ankit-saini-a061a1358) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:as3126061@gmail.com) 
